@@ -1,0 +1,5 @@
+# Run output, written by reproduce.sh.
+out/
+results/
+# Patroni ignores lib/ at every level; this kit needs its own.
+!lib/

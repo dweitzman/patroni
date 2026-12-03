@@ -1,0 +1,8 @@
+# Send only what the image needs from the repository root.
+*
+!setup.py
+!README.rst
+!requirements.txt
+!patroni
+!repros/docker/entrypoint.sh
+!repros/docker/patroni.yml.tpl
